@@ -320,10 +320,9 @@ reasoning traces, filters them through a quality gate, and distills gains via Lo
 Real-time, fully offline subtitles and translation for any audio on macOS or Windows — mic or
 system sound. Private, no cloud, no setup.
 
-### [elastic-vector-search](https://github.com/mailtoharutyunyan/elastic-vector-search) &nbsp;·&nbsp; [oauth2-oidc-demo](https://github.com/mailtoharutyunyan/oauth2-oidc-demo)
+### [oauth2-oidc-demo](https://github.com/mailtoharutyunyan/oauth2-oidc-demo) &nbsp;·&nbsp; `Java`
 
-Focused reference implementations: vector search on Elasticsearch and OAuth2 / OIDC flows with
-Spring Security.
+Reference implementation of OAuth2 / OIDC flows with Spring Security.
 
 ---
 
